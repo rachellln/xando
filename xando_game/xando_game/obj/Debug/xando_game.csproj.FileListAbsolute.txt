@@ -1,0 +1,31 @@
+Z:\Year 13\forms\xando_game\xando_game\bin\Debug\xando_game.exe.config
+Z:\Year 13\forms\xando_game\xando_game\bin\Debug\xando_game.exe
+Z:\Year 13\forms\xando_game\xando_game\bin\Debug\xando_game.pdb
+Z:\Year 13\forms\xando_game\xando_game\obj\Debug\xando_game.csproj.AssemblyReference.cache
+Z:\Year 13\forms\xando_game\xando_game\obj\Debug\xando_game.Form1.resources
+Z:\Year 13\forms\xando_game\xando_game\obj\Debug\xando_game.Properties.Resources.resources
+Z:\Year 13\forms\xando_game\xando_game\obj\Debug\xando_game.csproj.GenerateResource.cache
+Z:\Year 13\forms\xando_game\xando_game\obj\Debug\xando_game.csproj.CoreCompileInputs.cache
+Z:\Year 13\forms\xando_game\xando_game\obj\Debug\xando_game.exe
+Z:\Year 13\forms\xando_game\xando_game\obj\Debug\xando_game.pdb
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\bin\Debug\xando_game.exe.config
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\bin\Debug\xando_game.exe
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\bin\Debug\xando_game.pdb
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.csprojAssemblyReference.cache
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.Form1.resources
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.Properties.Resources.resources
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.csproj.GenerateResource.cache
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.csproj.CoreCompileInputs.cache
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.exe
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.pdb
+C:\Users\rache\OneDrive\Documents\Yr13\Computing\xando_game\xando_game\obj\Debug\xando_game.Form2.resources
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\bin\Debug\xando_game.exe.config
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\bin\Debug\xando_game.exe
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\bin\Debug\xando_game.pdb
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\obj\Debug\xando_game.csproj.AssemblyReference.cache
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\obj\Debug\xando_game.Properties.Resources.resources
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\obj\Debug\xando_game.csproj.GenerateResource.cache
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\obj\Debug\xando_game.csproj.CoreCompileInputs.cache
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\obj\Debug\xando_game.exe
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\obj\Debug\xando_game.pdb
+D:\Backups\School_Folders&DriveBackup\A2_AS\SSD\xando_game\xando_game\obj\Debug\xando_game.XOBoard.resources
